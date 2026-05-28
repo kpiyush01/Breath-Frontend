@@ -1,0 +1,4 @@
+category,unit,value,scope
+HQ Office Electricity,kWh,65000,scope2
+Warehouse Lighting,kWh,12000,scope2
+Server Room Power,kilowatts,45000,scope2
